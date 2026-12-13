@@ -1,4 +1,4 @@
-![maintenance](https://img.shields.io/maintenance/yes/2025)
+![maintenance](https://img.shields.io/maintenance/yes/2026)
 [![Ayuda en Python CI](https://github.com/AyudaEnPython/AyudaEnPython/actions/workflows/main.yml/badge.svg)](https://github.com/AyudaEnPython/AyudaEnPython/actions/workflows/main.yml)
 
      _____           _        _____        _____     _   _           
@@ -57,8 +57,8 @@ if __name__ == "__main__":
 * [ayudaenpython.github.io](https://github.com/AyudaEnPython/ayudaenpython.github.io):
   Sitio web de la comunidad AyudaEnPython
 
-> _*NOTA*_: Conforme se vayan agregando más repositorios, esta lista se irá
-> actualizando.
+> [!NOTE]
+> Conforme se vayan agregando más repositorios, esta lista se irá actualizando.
 
 ---
 
