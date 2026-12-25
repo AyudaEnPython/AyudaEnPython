@@ -46,9 +46,9 @@
    problema.
    Se cuidadoso al momento de reaccionar ante una publicación y/o
    comentario, evita usar 'me divierte' como burla o por molestar. Si crees que
-   una persona esta molestándote, no dudes en reportar; los reportes son anónimos
-   y tomaremos las medidas correspondientes (amonestación o separación definitiva
-   del grupo).
+   una persona esta molestándote, no dudes en reportar; los reportes son
+   anónimos y tomaremos las medidas correspondientes (amonestación o separación
+   definitiva del grupo).
 
 6. **No promovemos los mensajes internos**
 
@@ -73,11 +73,11 @@
 8. **Colaboración**
 
    Se permite la colaboración (artículos, videotutoriales, enlaces, archivos,
-   imágenes, porciones de código, etc) siempre y cuando el autor haya contribuido
-   de forma regular en el grupo (ayudado a otros integrantes) y su contenido sea
-   de calidad.
-   Si el contenido fomenta el uso de "wildcard imports" lo más probable es que sea
-   rechazado (Zen of Python).
+   imágenes, porciones de código, etc) siempre y cuando el autor haya
+   contribuido de forma regular en el grupo (ayudado a otros integrantes) y su
+   contenido sea de calidad.
+   Si el contenido fomenta el uso de "wildcard imports" lo más probable es que
+   sea rechazado (Zen of Python).
    Si la imagen de tu publicación hace una referencia indirecta a algún canal,
    página o promoción, edítala cubriendo tales referencias.
 
@@ -93,10 +93,11 @@
 
 10. **Tu publicación será revisada**
 
-    La aceptación de tu publicación dependerá del criterio de los administradores
-    y si esta no infringe ninguna las reglas. Si por el contrario tu publicación
-    es denegada, vuelve a redactarla tomando en cuenta la retroalimentación que
-    se brindó.
+    La aceptación de tu publicación dependerá del criterio de los
+    administradores y si esta no infringe ninguna las reglas. Si por el
+    contrario tu publicación es denegada, vuelve a redactarla tomando en cuenta
+    la retroalimentación que se brindó.
     Ten en cuenta que no se aceptan publicaciones duplicadas, de miembros
     amonestados y aquellas cuyo contenido tenga promociones (ver regla 8).
-    Si el perfil es falso, lo más probable es que la publicación no sea aceptada.
+    Si el perfil es falso, lo más probable es que la publicación no sea
+    aceptada.

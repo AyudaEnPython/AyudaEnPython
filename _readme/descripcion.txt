@@ -1,3 +1,4 @@
-Somos una [comunidad](www.facebook.com/groups/ayudaenpython/) dedicada a brindar apoyo y resolver cualquier duda, problema
-o consulta, ya sea de nivel principiante, intermedio o avanzado. Compartimos
-información, conocimientos y experiencias relacionadas a [Python](https://www.python.org/).
+Somos una [comunidad](www.facebook.com/groups/ayudaenpython/) dedicada a
+brindar apoyo y resolver cualquier duda, problema o consulta, ya sea de nivel
+principiante, intermedio o avanzado. Compartimos información, conocimientos y
+experiencias relacionadas a [Python](https://www.python.org/).
