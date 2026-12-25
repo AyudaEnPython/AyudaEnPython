@@ -2,7 +2,7 @@
 
 -- Comunicado a todos los miembros de la comunidad --
 
-Para este 2025, "Adevent of Code" llega con cambios importantes:
+Para este 2025, "Advent of Code" llega con cambios importantes:
 - Después de 10 años manteniendo el mismo ritmo, el creador (Eric Wastl) decidió reducir la cantidad de retos. Seguirá empezando el 1 de diciembre pero el evento terminará a mitad de mes.
 - Se tomó la decisión de eliminar la tabla de clasificación global para recuperar el espíritu original: disfrutar, aprender y resolver retos por diversión.
 

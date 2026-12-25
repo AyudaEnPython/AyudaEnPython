@@ -1,11 +1,11 @@
 ![maintenance](https://img.shields.io/maintenance/yes/2026)
 [![Ayuda en Python CI](https://github.com/AyudaEnPython/AyudaEnPython/actions/workflows/main.yml/badge.svg)](https://github.com/AyudaEnPython/AyudaEnPython/actions/workflows/main.yml)
 
-     _____           _        _____        _____     _   _           
-    |  _  |_ _ _ _ _| |___   |   __|___   |  _  |_ _| |_| |_ ___ ___ 
+     _____           _        _____        _____     _   _
+    |  _  |_ _ _ _ _| |___   |   __|___   |  _  |_ _| |_| |_ ___ ___
     |     | | | | | . | .'|  |   __|   |  |   __| | |  _|   | . |   |
     |__|__|_  |___|___|__,|  |_____|_|_|  |__|  |_  |_| |_|_|___|_|_|
-          |___|                                 |___|                             
+          |___|                                 |___|
 
 ## Descripción
 
@@ -31,30 +31,30 @@ if __name__ == "__main__":
     nombre = input("Ingresa tu nombre: ")
     print(saludar(nombre))
 ```
+
 ---
 
 ## Nuestros Repositorios
 
-
-* [Soluciones](https://github.com/AyudaEnPython/Soluciones):
+- [Soluciones](https://github.com/AyudaEnPython/Soluciones):
   Repositorio de soluciones en Python (comunidad AyudaEnPython) de diversos niveles (principiante, intermedio, avanzado)
 
-* [Prompting](https://github.com/AyudaEnPython/Prompting):
+- [Prompting](https://github.com/AyudaEnPython/Prompting):
   Repositorio de prompts de la comunidad AyudaEnPython
 
-* [Proyectos](https://github.com/AyudaEnPython/Proyectos):
+- [Proyectos](https://github.com/AyudaEnPython/Proyectos):
   Repositorio de proyectos realizados por la comunidad AyudaEnPython
 
-* [Revisiones](https://github.com/AyudaEnPython/Revisiones):
+- [Revisiones](https://github.com/AyudaEnPython/Revisiones):
   Repositorio de revisiones de código de diversos niveles (comunidad AyudaEnPython)
 
-* [Retos](https://github.com/AyudaEnPython/Retos):
+- [Retos](https://github.com/AyudaEnPython/Retos):
   Repositorio de retos en Python (comunidad AyudaEnPython)
 
-* [Herramientas](https://github.com/AyudaEnPython/Herramientas):
+- [Herramientas](https://github.com/AyudaEnPython/Herramientas):
   Repositorio de Herramientas de la comunidad AyudaEnPython
 
-* [ayudaenpython.github.io](https://github.com/AyudaEnPython/ayudaenpython.github.io):
+- [ayudaenpython.github.io](https://github.com/AyudaEnPython/ayudaenpython.github.io):
   Sitio web de la comunidad AyudaEnPython
 
 > [!NOTE]
