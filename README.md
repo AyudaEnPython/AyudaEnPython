@@ -1,30 +1,30 @@
 ![maintenance](https://img.shields.io/maintenance/yes/2026)
-[![Ayuda en Python CI](https://github.com/AyudaEnPython/AyudaEnPython/actions/workflows/main.yml/badge.svg)](https://github.com/AyudaEnPython/AyudaEnPython/actions/workflows/main.yml)
+[![AyudaEnPython CI](https://github.com/AyudaEnPython/AyudaEnPython/actions/workflows/main.yml/badge.svg)](https://github.com/AyudaEnPython/AyudaEnPython/actions/workflows/main.yml)
 
-     _____           _        _____        _____     _   _
-    |  _  |_ _ _ _ _| |___   |   __|___   |  _  |_ _| |_| |_ ___ ___
+_____           _        _____        _____     _   _           
+    |  _  |_ _ _ _ _| |___   |   __|___   |  _  |_ _| |_| |_ ___ ___ 
     |     | | | | | . | .'|  |   __|   |  |   __| | |  _|   | . |   |
     |__|__|_  |___|___|__,|  |_____|_|_|  |__|  |_  |_| |_|_|___|_|_|
           |___|                                 |___|
 
 ## Descripción
 
-Somos una [comunidad](www.facebook.com/groups/ayudaenpython/) dedicada a brindar apoyo y resolver cualquier duda, problema
-o consulta, ya sea de nivel principiante, intermedio o avanzado. Compartimos
-información, conocimientos y experiencias relacionadas a [Python](https://www.python.org/).
+Somos una [comunidad](www.facebook.com/groups/ayudaenpython/) dedicada a
+brindar apoyo y resolver cualquier duda, problema o consulta, ya sea de nivel
+principiante, intermedio o avanzado. Compartimos información, conocimientos y
+experiencias relacionadas a [Python](https://www.python.org/).
 
 ```python
 def saludar(nombre: str) -> str:
     """Saludo de bienvenida a los integrantes de la comunidad
-    'Ayuda en Python'.
+    'AyudaEnPython'.
 
     :param nombre: Nombre del usuario
     :type nombre: str
     :return: Mensaje de bienvenida
     :rtype: str
     """
-    return f"Hola {nombre.capitalize()}, " \
-        "'Ayuda en Python' te da la bienvenida!"
+    return f"Hola {nombre.capitalize()}, 'AyudaEnPython' te da la bienvenida!"
 
 
 if __name__ == "__main__":
@@ -38,25 +38,18 @@ if __name__ == "__main__":
 
 - [Soluciones](https://github.com/AyudaEnPython/Soluciones):
   Repositorio de soluciones en Python (comunidad AyudaEnPython) de diversos niveles (principiante, intermedio, avanzado)
-
 - [Prompting](https://github.com/AyudaEnPython/Prompting):
   Repositorio de prompts de la comunidad AyudaEnPython
-
 - [Proyectos](https://github.com/AyudaEnPython/Proyectos):
   Repositorio de proyectos realizados por la comunidad AyudaEnPython
-
 - [Revisiones](https://github.com/AyudaEnPython/Revisiones):
   Repositorio de revisiones de código de diversos niveles (comunidad AyudaEnPython)
-
 - [Retos](https://github.com/AyudaEnPython/Retos):
   Repositorio de retos en Python (comunidad AyudaEnPython)
-
 - [Herramientas](https://github.com/AyudaEnPython/Herramientas):
   Repositorio de Herramientas de la comunidad AyudaEnPython
-
 - [ayudaenpython.github.io](https://github.com/AyudaEnPython/ayudaenpython.github.io):
   Sitio web de la comunidad AyudaEnPython
-
 > [!NOTE]
 > Conforme se vayan agregando más repositorios, esta lista se irá actualizando.
 
@@ -112,9 +105,9 @@ if __name__ == "__main__":
    problema.
    Se cuidadoso al momento de reaccionar ante una publicación y/o
    comentario, evita usar 'me divierte' como burla o por molestar. Si crees que
-   una persona esta molestándote, no dudes en reportar; los reportes son anónimos
-   y tomaremos las medidas correspondientes (amonestación o separación definitiva
-   del grupo).
+   una persona esta molestándote, no dudes en reportar; los reportes son
+   anónimos y tomaremos las medidas correspondientes (amonestación o separación
+   definitiva del grupo).
 
 6. **No promovemos los mensajes internos**
 
@@ -139,11 +132,11 @@ if __name__ == "__main__":
 8. **Colaboración**
 
    Se permite la colaboración (artículos, videotutoriales, enlaces, archivos,
-   imágenes, porciones de código, etc) siempre y cuando el autor haya contribuido
-   de forma regular en el grupo (ayudado a otros integrantes) y su contenido sea
-   de calidad.
-   Si el contenido fomenta el uso de "wildcard imports" lo más probable es que sea
-   rechazado (Zen of Python).
+   imágenes, porciones de código, etc) siempre y cuando el autor haya
+   contribuido de forma regular en el grupo (ayudado a otros integrantes) y su
+   contenido sea de calidad.
+   Si el contenido fomenta el uso de "wildcard imports" lo más probable es que
+   sea rechazado (Zen of Python).
    Si la imagen de tu publicación hace una referencia indirecta a algún canal,
    página o promoción, edítala cubriendo tales referencias.
 
@@ -159,10 +152,11 @@ if __name__ == "__main__":
 
 10. **Tu publicación será revisada**
 
-    La aceptación de tu publicación dependerá del criterio de los administradores
-    y si esta no infringe ninguna las reglas. Si por el contrario tu publicación
-    es denegada, vuelve a redactarla tomando en cuenta la retroalimentación que
-    se brindó.
+    La aceptación de tu publicación dependerá del criterio de los
+    administradores y si esta no infringe ninguna las reglas. Si por el
+    contrario tu publicación es denegada, vuelve a redactarla tomando en cuenta
+    la retroalimentación que se brindó.
     Ten en cuenta que no se aceptan publicaciones duplicadas, de miembros
     amonestados y aquellas cuyo contenido tenga promociones (ver regla 8).
-    Si el perfil es falso, lo más probable es que la publicación no sea aceptada.
+    Si el perfil es falso, lo más probable es que la publicación no sea
+    aceptada.
